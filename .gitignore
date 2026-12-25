@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+c_core/*.o
+c_core/libiot_fota_boot.so
+c_core/test_c_core
+outputs/_*
+.env
